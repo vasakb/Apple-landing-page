@@ -1,0 +1,657 @@
+nav{
+    width: 100%;
+    height: auto;
+    /*border: 2px solid black;*/
+    display: flex;
+    margin-top: 0px;
+    position: fixed;
+    z-index: 1000;
+    background-color: white;
+    top: 0px;
+
+}
+
+.main-container{
+    /*border: 2px solid black;*/
+    z-index: 1;
+    padding-top: 102px;
+    /*justify-content: center;   vertical center 
+    align-items: center;       horizontal center 
+    min-height: 100vh;    take full height */
+}
+
+.dribble-icon{
+    height: 59px;
+    width: 140px;
+    /*border: 2px solid red;*/
+    background-image: url("https://logos-world.net/wp-content/uploads/2023/09/Dribbble-Logo.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: 53px;
+}
+
+.search{
+    height: 57px;
+    width: 464px;
+    border: 2px solid white;
+    margin-left: 27px;
+    border-radius: 41px;
+    background-color: #c2bfbf52;
+    padding-left: 24px;
+    font-size: 16px;
+    margin-top: 3px;
+    margin-left: 35px;
+
+}
+
+img{
+    
+    height: 45px;
+    width: 52px;
+    border-radius: 50%;
+}
+.details{
+    height: auto;
+    width: 515px;
+    margin-left: 35px;
+    /*border: 2px solid rgb(210, 38, 67);*/
+    display: flex;
+    gap: 35px;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+   
+}
+
+.sign-up{
+    width: 260px;
+    /*border: 2px solid red;*/
+    display: flex;
+    margin-left: 15%;
+    gap: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding-left: 60px;
+    padding-top: 6px;
+    
+}
+.Login{
+    height: 50px;
+    width: 100px;
+    margin-top: 3px;
+    border-radius: 100px;
+    background-color: black;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.landing-page{
+    height: auto;
+    width: auto;
+    /*border: 2px solid red;*/
+    text-align: center;
+    margin-top: 40px;
+}
+
+.Heading{
+    font-weight: 700;
+    font-size: 38px;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-bottom: 15px;
+    
+}
+.below-heading{
+    font-size: 20px;
+    font-weight: 400;
+    color: #6e6d7a;
+    text-align: center;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.products{
+    /*border: 2px solid rgb(0, 72, 255);*/
+    height: auto;
+    width: auto;
+    display: flex;
+    padding-left: 56px;
+    gap: 45px;
+    flex-wrap: wrap;
+    
+}
+
+
+
+
+
+.box{
+    /*border: 2px solid red;*/
+    margin-top: 21px;
+    margin-bottom: 21px;
+    height: 315px;
+    width: 22%;
+    border-radius: 12px;
+}
+
+#pic{
+    height: 260px;
+    width: 345px;
+    /*border: 2px solid blue;*/
+    border-radius: 12px;
+
+}
+
+.picture1{
+    
+    background-image: url("assets/banking-comp.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture2{
+    
+    background-image: url("assets/Homepod.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture3{
+    
+    background-image: url("assets/mini-smarter.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture4{
+    
+    
+    background-image: url("assets/DailyUI.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture5{
+   
+    background-image: url("assets/sec-row-pic1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture6{
+    
+    background-image: url("assets/Automate-reports.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.apple-video{
+    height: 260px;
+    width: 345px;
+    /*border: 2px solid blue;*/
+    border-radius: 12px;
+}
+
+.picture7{
+    
+    background-image: url("assets/concept.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture8{
+    
+    background-image: url("assets/apple-fittness.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picture8{
+    
+    background-image: url("assets/apple-fittness.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.summer-mini{
+    height: 260px;
+    width: 345px;
+    /*border: 2px solid blue;*/
+    border-radius: 12px;
+}
+
+.description{
+    height: 55px;
+    width: 345px;
+    border-radius: 12px;
+    /*border: 2px solid rgb(88, 7, 88);*/
+    display: flex;
+    gap: 7px;
+    padding-right: 10px;
+
+}
+
+/*.description p{
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    
+}*/
+
+
+.prod-details{
+    height: auto;
+    width: 245px;
+    /*border: 2px solid red;*/
+    display: flex;
+    gap: 7px;
+    justify-content: center;
+    padding-right: 60px;
+    padding-top: 3px;
+
+    
+}
+
+.prod-details p{
+    margin-top: 12px;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.publicresponse{
+    height: 53px;
+    width: 145px;
+    /*border: 2px solid black;*/
+    /*margin-left: 30px;*/
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.publicresponse p{
+    margin-top: 12px;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+
+.prod-icon{
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    /*border: 3px solid rgb(20, 8, 5);*/
+    /*margin-left: 6px;*/
+    margin-top: 9px;
+}
+
+#icon1{
+    background-image: url("https://cdn.dribbble.com/users/6454839/avatars/small/a615730b861d93eaebc6a7c1ec276489.jpg?1622535470");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon2{
+    background-image: url("assets/icon2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon3{
+    background-image: url("assets/icon3.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon4{
+    background-image: url("assets/icon4.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon5{
+    background-image: url("assets/icon5.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon6{
+    background-image: url("assets/icon6.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon7{
+    background-image: url("assets/icon7.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#icon8{
+    background-image: url("assets/icon8.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#icon9{
+    background-image: url("assets/icon9.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.sign-up-button{
+    width: 176px;
+    height: 45px;
+    border: 2px solid rgb(24, 23, 23);
+    background-color: black;
+    color: white;
+    margin-top: 60px;
+    border-radius: 31px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #0d0c22;;
+}
+
+
+/*infinite scroll*/
+/*.container1{
+    margin: 100px auto;
+    width: 90%;
+    border: 2px solid red;
+
+}
+
+.container2{
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    display: flex;
+
+}
+
+.card{
+    flex: 0 0 5em;
+    
+    padding: 1em;
+    border: 2px solid rgb(246, 15, 246);
+    margin-top: 3px;
+    margin-bottom: 3px;
+    background-color: rgb(255, 205, 196);
+    
+}/*
+
+
+/*infinite scroll*/
+
+.container1{
+    /*border: 2px solid red;*/
+    padding-left: 17px;
+    width: 100%;
+    height: auto;
+    overflow-x: auto;
+    display: flex;
+    gap: 58px;
+    margin-top: 65px;
+}
+
+
+
+.container2{
+    display: flex;
+    gap: 58px;
+    animation: spin 35s infinite linear;
+
+}
+
+/*#set-1{
+    border: 2px solid green;*/
+
+
+/*#set-2{
+    border: 2px solid rgb(208, 0, 177);
+}*/
+
+
+
+@keyframes spin{
+    from{
+        translate: 0;
+    }
+    to{
+        translate: -100%;
+    }
+}
+
+.card{
+    flex: 0 0 12em;
+    height: 190px;
+    /*border-radius: 50%;*/
+    /*border: 3px solid black;*/
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+/*photots inside the cards*/
+#p1{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/illustration.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+
+}
+
+#p2{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/branding.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+#p3{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/mobile.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+#p4{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/product-design.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+#p5{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/animation.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+#p6{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/Typography.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+#p7{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/web-design.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+#p8{
+    height: 157px;
+    width: 210px;
+    /*border: 2px solid blue;*/
+    background-image: url("assets/infinite-scroll-pics/print.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 9px;
+}
+
+
+.pic_name{
+    color: #0d0c22;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 6px;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-left: 10px;
+}
+
+.container_before_footer{
+    width: 100%;
+    /*border: 2px soid red;*/
+    height: auto;
+}
+
+
+.container-before-footer{
+    height: 100px;
+    width: 100%;
+    /*border: 3px solid rgb(13, 0, 255);*/
+    margin-top: 65px;
+    margin-left: 10px;
+    display: flex;
+}
+
+.sec-dribble-icon{
+
+    height: 75px;
+    width: 135px;
+    background-image: url("https://logos-world.net/wp-content/uploads/2023/09/Dribbble-Logo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    /*border: 2px solid red;*/
+    margin-left: 125px;
+
+}
+
+.things-you-can-do-with-dribble{
+    display: flex;
+    gap: 50px;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    /*border: 3px solid green;*/
+    margin-left: 85px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+}
+
+.twitter{
+    
+    /*border: 2px solid red;*/
+    background-image: url("assets/app-icons/tweeticon.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+
+.facebook{
+    
+    /*border: 2px solid red;*/
+    background-image: url("assets/app-icons/facebook.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+
+.instagram{
+    
+    /*border: 2px solid red;*/
+    background-image: url("assets/app-icons/instaicon.png\ .png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+
+.whatsapp{
+    
+    /*border: 2px solid red;*/
+    background-image: url("assets/app-icons/whatsapp.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+#small-icon{
+    height: 30px;
+    width: 30px;
+    margin-top: 13px;
+    
+}
+
+.available-on{
+    height: auto;
+    width: auto;
+    /*border: 2px solid rgb(25, 2, 25);*/
+    display: flex;
+    gap: 25px;
+}
+
+.footer{
+    
+    top: 0; /* Stick it to the top of the page */
+    left: 0;
+    width: 100%;
+    z-index: 2000; /* higher than your nav’s z-index (1000) */
+    height: auto;
+    border: 7px solid rgb(30, 9, 9);
+    color: white;
+    background-color: rgb(6, 6, 31);
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 115px;
+    
+
+} 
+
+.main-container {
+  position: relative;
+  z-index: 1; /* behind the fixed elements */
+  padding-top: 140px; /* space for black + white bars */
+}
+
+
+#terms-apply{
+    height: 45px;
+    width: 145px;
+    margin-left: 28px;
+    border-radius: 100px;
+    margin-top: 6px;
+    font-size: 14px;
+}
